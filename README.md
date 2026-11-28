@@ -4,7 +4,7 @@ An AI chatbot that answers questions about **Rajat**: his projects, skills, educ
 
 Built with **Retrieval-Augmented Generation (RAG)** using LangChain, FAISS, FastEmbed embeddings, Groq LLMs and a Streamlit chat UI.
 
-> **Live demo:** _add your Streamlit Cloud link here after deployment_
+> **Live demo:** https://ask-rajat.streamlit.app/
 
 ## Features
 
