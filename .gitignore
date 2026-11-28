@@ -1,0 +1,29 @@
+# Secrets (never push these)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Generated vector index (rebuilt automatically from data/)
+index/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
