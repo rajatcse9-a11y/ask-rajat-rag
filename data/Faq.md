@@ -52,6 +52,9 @@ A: You can reach Rajat on LinkedIn, or through the email linked on his GitHub pr
 Q: Where can I see Rajat's code?
 A: Rajat's code is on GitHub at https://github.com/rajatcse9-a11y, where each project has its own repository.
 
+Q: portfolio link here?
+A:https://myidentiwithportfolio.netlify.app
+
 Q: Where can I download Rajat's resume?
 A: There is a Download Resume button in the sidebar of this app.
 
